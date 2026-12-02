@@ -73,6 +73,7 @@
   * [Acronyms](nfc/acronyms.md)
   * [MIFARE](nfc/mifare/README.md)
     * [MIFARE Classic](nfc/mifare/mifare-classic.md)
+    * [Cricut Stickerpix](nfc/mifare/cricut-stickerpix.md)
   * [nfclib](nfc/nfclib.md)
   * [Laundry cards](nfc/laundry-cards.md)
 * [Openssl](openssl.md)
