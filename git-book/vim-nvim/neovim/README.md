@@ -31,7 +31,7 @@ layout:
 
 The env variable `NVIM_APPNAME` defines the directory name, by defaults it's `nvim`, this variable allows to have different nvim installation in isolated environments
 
-* **Config**: `~/.config/nvim/`
+* **Config (a.k.a runtime path)**: `~/.config/nvim/`
   * User configs
 * **Data**: `~/.local/share/nvim/`
   * Plugins
@@ -49,6 +49,7 @@ The env variable `NVIM_APPNAME` defines the directory name, by defaults it's `nv
 :echo stdpath('data')
 :echo stdpath('run')
 :echo stdpath('state')
+set runtimepath
 ```
 
 ## Mappings
