@@ -1,6 +1,7 @@
 # Table of contents
 
 * [Acronyms](README.md)
+* [CAN](can.md)
 * [Beaglebone Black](beaglebone-black.md)
 * [uv](uv.md)
 * [7DTD mods](7dtd-mods.md)
