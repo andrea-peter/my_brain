@@ -5,7 +5,7 @@
 * A: 11 bit CAN ID
 * B: 18 bit CAN ID
 
-## Frame types
+### Frame types
 
 * Data: Frame containing node data for transmission
 * Remote: Frame requesting transmission of a specific identifier
@@ -15,6 +15,13 @@
 ## ISO-TP (ISO 15765-2)
 
 Transport protocol on top of CAN
+
+### Frame types
+
+* SS: Single frame
+* FF: First frame
+* CF: Consecutive frame
+* FC: Flow control
 
 ***
 
